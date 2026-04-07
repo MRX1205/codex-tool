@@ -1,0 +1,632 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0115B0B7A6F43036C33744CF /* QuotaProbeRunner.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C44A0901A9F8C17E3C4B0A7 /* QuotaProbeRunner.swift */; };
+		040CC4DBB3A42CCA55DA5B4D /* QuotaProbeRunnerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84C0BC44F9ED69E968FE82D8 /* QuotaProbeRunnerTests.swift */; };
+		04B34CDD558B6805EB41CC85 /* CredentialStorageMode.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAB51FDCDCEBF59879E80072 /* CredentialStorageMode.swift */; };
+		052393D1224378FB52698EBA /* DateFormatting.swift in Sources */ = {isa = PBXBuildFile; fileRef = 975297920E8C3E2A328F6031 /* DateFormatting.swift */; };
+		0D434E19521FFB4BB177C17E /* StartupLauncher.swift in Sources */ = {isa = PBXBuildFile; fileRef = 863100BD1EC6423667DE237A /* StartupLauncher.swift */; };
+		0E1AC92B0461EAD551D194A9 /* SwitchService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2483B76A2E33D029B7DF542 /* SwitchService.swift */; };
+		1147D33EDE43C9A3C65FD86A /* DiagnosticsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C6F8FFB477711E71A45EE457 /* DiagnosticsView.swift */; };
+		1D16275B3BA72A1A54B3EE1F /* ProfileRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 588F59D0E58A304BA78A7B9E /* ProfileRepository.swift */; };
+		2019D98F0FEDD6EB15E4DAAF /* CodexProcessController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 09913AFA165BF8A9C803D74F /* CodexProcessController.swift */; };
+		213B1B40C7A9BEA9B5419312 /* KeychainCredentialStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = F85DCA67AFE2450B521B5C3C /* KeychainCredentialStore.swift */; };
+		2490AA898F9AB21A4DFE5B83 /* CodexProfile.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66ED3B38BE03A6F102B10D7C /* CodexProfile.swift */; };
+		2521B82C744B2640C5FEF836 /* QuotaSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B0AEF06776EADD4BFCC1E95 /* QuotaSnapshot.swift */; };
+		27B8DBCBDDA30F296F68E417 /* QuotaService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0E17EC54CDDB499F133B075 /* QuotaService.swift */; };
+		2879F0F329A70F868A963842 /* TransactionStateMachineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 512747899B841335C3AE1FDB /* TransactionStateMachineTests.swift */; };
+		3F0A983CF30B4732A90B1A43 /* Cocoa.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F9A32E905E10E68BEB830868 /* Cocoa.framework */; };
+		40596A1B83E9DF492155B562 /* AppEnvironment.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC038C7FF0FE3E33C3C86580 /* AppEnvironment.swift */; };
+		42D03AB72DF7A8774B67A3AF /* RedactorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2FBA660C376DCCC3466BDF38 /* RedactorTests.swift */; };
+		4CA845C6F162D7F5E0E47BD8 /* CredentialStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC41BE8DE1F5584260D8B74F /* CredentialStore.swift */; };
+		4E00D10ABEE2E4AD92992DBC /* SwitchTransactionRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50022A2E71D83166E47FB358 /* SwitchTransactionRecord.swift */; };
+		4F2C22B6FA850B1C30E9C352 /* ProfileManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E1585610B4E07A40F20A391 /* ProfileManager.swift */; };
+		5AB98D68A16F7582791BFF36 /* SwitchStateMachine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 546DB839341ED3434153DACF /* SwitchStateMachine.swift */; };
+		621FF61BA941995B75CCB07A /* FileSystemPaths.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5484D626F9816D2254E914F4 /* FileSystemPaths.swift */; };
+		62A4DAB854D92171DDE3DC65 /* QuotaServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 72EC20237982850AC97780C2 /* QuotaServiceTests.swift */; };
+		66A03DA8B7580E8FDE1AB8DA /* MenuBarRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6AAB039A5D573DD46210416 /* MenuBarRootView.swift */; };
+		66BC81F5DF301C615281D618 /* ProfileEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A217206178110BEBEABDA5B /* ProfileEditorView.swift */; };
+		7712F96A63D16B1E050DC5D1 /* AppError.swift in Sources */ = {isa = PBXBuildFile; fileRef = E30118260CE0DCD4BE30502E /* AppError.swift */; };
+		80CCCD822EB8D50C339138D4 /* FileBackedCredentialStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15DAE09961FD70FCD0B02BD8 /* FileBackedCredentialStoreTests.swift */; };
+		82B4ECFBF4C5CC324288D21B /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A715551C16FB4F009F2F9FA /* SettingsView.swift */; };
+		86A5A07C333037580DD9DDB6 /* Cocoa.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F9A32E905E10E68BEB830868 /* Cocoa.framework */; };
+		88ECF81B7BBCEE298C534834 /* ProfileRepositoryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A725EBB0C0505F3DBCFC945 /* ProfileRepositoryTests.swift */; };
+		89A80F2309A604DD63F8F97E /* Redactor.swift in Sources */ = {isa = PBXBuildFile; fileRef = E86184AABE59AAD673D4ACE2 /* Redactor.swift */; };
+		8AE5A9B60AFFF63EBDC91701 /* AtomicFileCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D3AAC241FC0F160B434C18D /* AtomicFileCoordinator.swift */; };
+		8B55F5AB44A6F7D4A2C80632 /* KeychainReference.swift in Sources */ = {isa = PBXBuildFile; fileRef = E37ADA97FCFC1196B5180023 /* KeychainReference.swift */; };
+		9911CB387DA77257C533348D /* CompositeCredentialStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6AA4261DC3BE96D1389991D8 /* CompositeCredentialStore.swift */; };
+		9DE1F908DDA9E1DAB8BBF9DF /* AppViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 49BC1430D5735B25ACB1D7FA /* AppViewModel.swift */; };
+		A66BC37EFF3208056F078433 /* FileBackedCredentialStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = CBD74F738C3F380F9CE9188C /* FileBackedCredentialStore.swift */; };
+		ABB6AEB38BD52D09BAB666D1 /* CapturedArtifact.swift in Sources */ = {isa = PBXBuildFile; fileRef = 792AEA3D7FA203CB1B1E53E8 /* CapturedArtifact.swift */; };
+		AEA5EF3F1599FA94EAE754B3 /* CodexInstallationDetector.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8526AABB4BC7005F07BB4B8 /* CodexInstallationDetector.swift */; };
+		B89A4D511FB7FDBB6E99D0DF /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 846CEE8B21270057C236F330 /* Assets.xcassets */; };
+		C24938B3D6CE0704F4AFAF59 /* SwitchServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 33B93A2BC0C95045A86DECCD /* SwitchServiceTests.swift */; };
+		CB1158B87E1B1A15E526DBEA /* SecureLogger.swift in Sources */ = {isa = PBXBuildFile; fileRef = A03C817AC73C85FE9C44F3F2 /* SecureLogger.swift */; };
+		DA2FFA258A17FC8B8FC0270B /* ProfileRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40D438A57A7F38A46F051ADF /* ProfileRowView.swift */; };
+		DCF234BE975E686A4437DDDB /* FileManager+Directories.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1513551DDBEFFAC12E5EB6FB /* FileManager+Directories.swift */; };
+		F2E7FA82AE29BE8571DA6F08 /* KeychainCredentialStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5690729133E5D56BCDD88D63 /* KeychainCredentialStoreTests.swift */; };
+		F6A7019956DE0B5C86A63D4B /* AccountType.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C590B88825B8922184BA172 /* AccountType.swift */; };
+		F6FAFD3660008B4F6789974D /* SwitchPhase.swift in Sources */ = {isa = PBXBuildFile; fileRef = 449A98D8F81DC808F63EB201 /* SwitchPhase.swift */; };
+		FA8C3F3FCF607DD8252E8BB0 /* CodexAccountSwitcherApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A9CDE77DE31843A6322B5F0 /* CodexAccountSwitcherApp.swift */; };
+		FBC1298705F4293EA1574FB2 /* TestSupport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 61249D7105B50A94BA941ED4 /* TestSupport.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		A030BF2EAB1876DFC1745A9E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C86A1DEAF6C0A7B82B9EE6D6 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = BC3450C150900E02FDF98CA3;
+			remoteInfo = CodexAccountSwitcher;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		09913AFA165BF8A9C803D74F /* CodexProcessController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CodexProcessController.swift; path = Services/CodexProcessController.swift; sourceTree = "<group>"; };
+		1513551DDBEFFAC12E5EB6FB /* FileManager+Directories.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "FileManager+Directories.swift"; path = "Utilities/FileManager+Directories.swift"; sourceTree = "<group>"; };
+		15DAE09961FD70FCD0B02BD8 /* FileBackedCredentialStoreTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = FileBackedCredentialStoreTests.swift; sourceTree = "<group>"; };
+		2D3AAC241FC0F160B434C18D /* AtomicFileCoordinator.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AtomicFileCoordinator.swift; path = Utilities/AtomicFileCoordinator.swift; sourceTree = "<group>"; };
+		2FBA660C376DCCC3466BDF38 /* RedactorTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = RedactorTests.swift; sourceTree = "<group>"; };
+		33B93A2BC0C95045A86DECCD /* SwitchServiceTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SwitchServiceTests.swift; sourceTree = "<group>"; };
+		3A725EBB0C0505F3DBCFC945 /* ProfileRepositoryTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ProfileRepositoryTests.swift; sourceTree = "<group>"; };
+		40D438A57A7F38A46F051ADF /* ProfileRowView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ProfileRowView.swift; path = Views/ProfileRowView.swift; sourceTree = "<group>"; };
+		449A98D8F81DC808F63EB201 /* SwitchPhase.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SwitchPhase.swift; path = Models/SwitchPhase.swift; sourceTree = "<group>"; };
+		481D2B92E5F6CE8321879B6E /* generate_xcodeproj.rb */ = {isa = PBXFileReference; includeInIndex = 1; name = generate_xcodeproj.rb; path = Scripts/generate_xcodeproj.rb; sourceTree = "<group>"; };
+		49BC1430D5735B25ACB1D7FA /* AppViewModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AppViewModel.swift; path = App/AppViewModel.swift; sourceTree = "<group>"; };
+		4A217206178110BEBEABDA5B /* ProfileEditorView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ProfileEditorView.swift; path = Views/ProfileEditorView.swift; sourceTree = "<group>"; };
+		4B0AEF06776EADD4BFCC1E95 /* QuotaSnapshot.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = QuotaSnapshot.swift; path = Models/QuotaSnapshot.swift; sourceTree = "<group>"; };
+		50022A2E71D83166E47FB358 /* SwitchTransactionRecord.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SwitchTransactionRecord.swift; path = Models/SwitchTransactionRecord.swift; sourceTree = "<group>"; };
+		512747899B841335C3AE1FDB /* TransactionStateMachineTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = TransactionStateMachineTests.swift; sourceTree = "<group>"; };
+		546DB839341ED3434153DACF /* SwitchStateMachine.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SwitchStateMachine.swift; path = Services/SwitchStateMachine.swift; sourceTree = "<group>"; };
+		5484D626F9816D2254E914F4 /* FileSystemPaths.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = FileSystemPaths.swift; path = Utilities/FileSystemPaths.swift; sourceTree = "<group>"; };
+		5690729133E5D56BCDD88D63 /* KeychainCredentialStoreTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = KeychainCredentialStoreTests.swift; sourceTree = "<group>"; };
+		588F59D0E58A304BA78A7B9E /* ProfileRepository.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ProfileRepository.swift; path = Stores/ProfileRepository.swift; sourceTree = "<group>"; };
+		5A9CDE77DE31843A6322B5F0 /* CodexAccountSwitcherApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CodexAccountSwitcherApp.swift; path = App/CodexAccountSwitcherApp.swift; sourceTree = "<group>"; };
+		5C590B88825B8922184BA172 /* AccountType.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AccountType.swift; path = Models/AccountType.swift; sourceTree = "<group>"; };
+		61249D7105B50A94BA941ED4 /* TestSupport.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = TestSupport.swift; sourceTree = "<group>"; };
+		66ED3B38BE03A6F102B10D7C /* CodexProfile.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CodexProfile.swift; path = Models/CodexProfile.swift; sourceTree = "<group>"; };
+		6AA4261DC3BE96D1389991D8 /* CompositeCredentialStore.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CompositeCredentialStore.swift; path = Stores/CompositeCredentialStore.swift; sourceTree = "<group>"; };
+		6E1585610B4E07A40F20A391 /* ProfileManager.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ProfileManager.swift; path = Services/ProfileManager.swift; sourceTree = "<group>"; };
+		72EC20237982850AC97780C2 /* QuotaServiceTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = QuotaServiceTests.swift; sourceTree = "<group>"; };
+		792AEA3D7FA203CB1B1E53E8 /* CapturedArtifact.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CapturedArtifact.swift; path = Models/CapturedArtifact.swift; sourceTree = "<group>"; };
+		846CEE8B21270057C236F330 /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; name = Assets.xcassets; path = Resources/Assets.xcassets; sourceTree = "<group>"; };
+		84C0BC44F9ED69E968FE82D8 /* QuotaProbeRunnerTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = QuotaProbeRunnerTests.swift; sourceTree = "<group>"; };
+		863100BD1EC6423667DE237A /* StartupLauncher.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = StartupLauncher.swift; path = Services/StartupLauncher.swift; sourceTree = "<group>"; };
+		8A715551C16FB4F009F2F9FA /* SettingsView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SettingsView.swift; path = Views/SettingsView.swift; sourceTree = "<group>"; };
+		975297920E8C3E2A328F6031 /* DateFormatting.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = DateFormatting.swift; path = Utilities/DateFormatting.swift; sourceTree = "<group>"; };
+		9C44A0901A9F8C17E3C4B0A7 /* QuotaProbeRunner.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = QuotaProbeRunner.swift; path = Services/QuotaProbeRunner.swift; sourceTree = "<group>"; };
+		A03C817AC73C85FE9C44F3F2 /* SecureLogger.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SecureLogger.swift; path = Services/SecureLogger.swift; sourceTree = "<group>"; };
+		A0E17EC54CDDB499F133B075 /* QuotaService.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = QuotaService.swift; path = Services/QuotaService.swift; sourceTree = "<group>"; };
+		A6AAB039A5D573DD46210416 /* MenuBarRootView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = MenuBarRootView.swift; path = Views/MenuBarRootView.swift; sourceTree = "<group>"; };
+		AC038C7FF0FE3E33C3C86580 /* AppEnvironment.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AppEnvironment.swift; path = App/AppEnvironment.swift; sourceTree = "<group>"; };
+		AC7B1E456DE191C0A651D017 /* CodexAccountSwitcherTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = CodexAccountSwitcherTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		BC41BE8DE1F5584260D8B74F /* CredentialStore.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CredentialStore.swift; path = Stores/CredentialStore.swift; sourceTree = "<group>"; };
+		C6F8FFB477711E71A45EE457 /* DiagnosticsView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = DiagnosticsView.swift; path = Views/DiagnosticsView.swift; sourceTree = "<group>"; };
+		CBD74F738C3F380F9CE9188C /* FileBackedCredentialStore.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = FileBackedCredentialStore.swift; path = Stores/FileBackedCredentialStore.swift; sourceTree = "<group>"; };
+		DDA44C7592A8B4A5C8DA032F /* CodexAccountSwitcher.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CodexAccountSwitcher.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E30118260CE0DCD4BE30502E /* AppError.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AppError.swift; path = Utilities/AppError.swift; sourceTree = "<group>"; };
+		E37ADA97FCFC1196B5180023 /* KeychainReference.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = KeychainReference.swift; path = Models/KeychainReference.swift; sourceTree = "<group>"; };
+		E86184AABE59AAD673D4ACE2 /* Redactor.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Redactor.swift; path = Services/Redactor.swift; sourceTree = "<group>"; };
+		F2483B76A2E33D029B7DF542 /* SwitchService.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SwitchService.swift; path = Services/SwitchService.swift; sourceTree = "<group>"; };
+		F8526AABB4BC7005F07BB4B8 /* CodexInstallationDetector.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CodexInstallationDetector.swift; path = Services/CodexInstallationDetector.swift; sourceTree = "<group>"; };
+		F85DCA67AFE2450B521B5C3C /* KeychainCredentialStore.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = KeychainCredentialStore.swift; path = Stores/KeychainCredentialStore.swift; sourceTree = "<group>"; };
+		F9A32E905E10E68BEB830868 /* Cocoa.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Cocoa.framework; path = Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.0.sdk/System/Library/Frameworks/Cocoa.framework; sourceTree = DEVELOPER_DIR; };
+		FAB51FDCDCEBF59879E80072 /* CredentialStorageMode.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CredentialStorageMode.swift; path = Models/CredentialStorageMode.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		0C85D53252FBF122F9CD7F94 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				86A5A07C333037580DD9DDB6 /* Cocoa.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6F60EFB20E10340C9733694C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3F0A983CF30B4732A90B1A43 /* Cocoa.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		10827D1A70FECB75D6C32E31 = {
+			isa = PBXGroup;
+			children = (
+				702256F6081A4762513077E9 /* Products */,
+				4D7EEBE1CE48457B8A8C6C0B /* Frameworks */,
+				76BC81D1D0B979ED1362D4D7 /* CodexAccountSwitcher */,
+				D6B5158A3EC0E8721C69E633 /* CodexAccountSwitcherTests */,
+				45B6D018EBBC0FA2616A13BE /* Scripts */,
+			);
+			sourceTree = "<group>";
+		};
+		45B6D018EBBC0FA2616A13BE /* Scripts */ = {
+			isa = PBXGroup;
+			children = (
+				481D2B92E5F6CE8321879B6E /* generate_xcodeproj.rb */,
+			);
+			name = Scripts;
+			path = Scripts;
+			sourceTree = "<group>";
+		};
+		4D7EEBE1CE48457B8A8C6C0B /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				B8464C8BE4E08DC8DA328B67 /* OS X */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		702256F6081A4762513077E9 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				DDA44C7592A8B4A5C8DA032F /* CodexAccountSwitcher.app */,
+				AC7B1E456DE191C0A651D017 /* CodexAccountSwitcherTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		76BC81D1D0B979ED1362D4D7 /* CodexAccountSwitcher */ = {
+			isa = PBXGroup;
+			children = (
+				AC038C7FF0FE3E33C3C86580 /* AppEnvironment.swift */,
+				49BC1430D5735B25ACB1D7FA /* AppViewModel.swift */,
+				5A9CDE77DE31843A6322B5F0 /* CodexAccountSwitcherApp.swift */,
+				5C590B88825B8922184BA172 /* AccountType.swift */,
+				792AEA3D7FA203CB1B1E53E8 /* CapturedArtifact.swift */,
+				66ED3B38BE03A6F102B10D7C /* CodexProfile.swift */,
+				FAB51FDCDCEBF59879E80072 /* CredentialStorageMode.swift */,
+				E37ADA97FCFC1196B5180023 /* KeychainReference.swift */,
+				4B0AEF06776EADD4BFCC1E95 /* QuotaSnapshot.swift */,
+				449A98D8F81DC808F63EB201 /* SwitchPhase.swift */,
+				50022A2E71D83166E47FB358 /* SwitchTransactionRecord.swift */,
+				F8526AABB4BC7005F07BB4B8 /* CodexInstallationDetector.swift */,
+				09913AFA165BF8A9C803D74F /* CodexProcessController.swift */,
+				6E1585610B4E07A40F20A391 /* ProfileManager.swift */,
+				9C44A0901A9F8C17E3C4B0A7 /* QuotaProbeRunner.swift */,
+				A0E17EC54CDDB499F133B075 /* QuotaService.swift */,
+				E86184AABE59AAD673D4ACE2 /* Redactor.swift */,
+				A03C817AC73C85FE9C44F3F2 /* SecureLogger.swift */,
+				863100BD1EC6423667DE237A /* StartupLauncher.swift */,
+				F2483B76A2E33D029B7DF542 /* SwitchService.swift */,
+				546DB839341ED3434153DACF /* SwitchStateMachine.swift */,
+				6AA4261DC3BE96D1389991D8 /* CompositeCredentialStore.swift */,
+				BC41BE8DE1F5584260D8B74F /* CredentialStore.swift */,
+				CBD74F738C3F380F9CE9188C /* FileBackedCredentialStore.swift */,
+				F85DCA67AFE2450B521B5C3C /* KeychainCredentialStore.swift */,
+				588F59D0E58A304BA78A7B9E /* ProfileRepository.swift */,
+				E30118260CE0DCD4BE30502E /* AppError.swift */,
+				2D3AAC241FC0F160B434C18D /* AtomicFileCoordinator.swift */,
+				975297920E8C3E2A328F6031 /* DateFormatting.swift */,
+				1513551DDBEFFAC12E5EB6FB /* FileManager+Directories.swift */,
+				5484D626F9816D2254E914F4 /* FileSystemPaths.swift */,
+				C6F8FFB477711E71A45EE457 /* DiagnosticsView.swift */,
+				A6AAB039A5D573DD46210416 /* MenuBarRootView.swift */,
+				4A217206178110BEBEABDA5B /* ProfileEditorView.swift */,
+				40D438A57A7F38A46F051ADF /* ProfileRowView.swift */,
+				8A715551C16FB4F009F2F9FA /* SettingsView.swift */,
+				846CEE8B21270057C236F330 /* Assets.xcassets */,
+			);
+			name = CodexAccountSwitcher;
+			path = CodexAccountSwitcher;
+			sourceTree = "<group>";
+		};
+		B8464C8BE4E08DC8DA328B67 /* OS X */ = {
+			isa = PBXGroup;
+			children = (
+				F9A32E905E10E68BEB830868 /* Cocoa.framework */,
+			);
+			name = "OS X";
+			sourceTree = "<group>";
+		};
+		D6B5158A3EC0E8721C69E633 /* CodexAccountSwitcherTests */ = {
+			isa = PBXGroup;
+			children = (
+				15DAE09961FD70FCD0B02BD8 /* FileBackedCredentialStoreTests.swift */,
+				5690729133E5D56BCDD88D63 /* KeychainCredentialStoreTests.swift */,
+				3A725EBB0C0505F3DBCFC945 /* ProfileRepositoryTests.swift */,
+				84C0BC44F9ED69E968FE82D8 /* QuotaProbeRunnerTests.swift */,
+				72EC20237982850AC97780C2 /* QuotaServiceTests.swift */,
+				2FBA660C376DCCC3466BDF38 /* RedactorTests.swift */,
+				33B93A2BC0C95045A86DECCD /* SwitchServiceTests.swift */,
+				61249D7105B50A94BA941ED4 /* TestSupport.swift */,
+				512747899B841335C3AE1FDB /* TransactionStateMachineTests.swift */,
+			);
+			name = CodexAccountSwitcherTests;
+			path = CodexAccountSwitcherTests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		BC3450C150900E02FDF98CA3 /* CodexAccountSwitcher */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DA09AD694E7A1544F330D3FE /* Build configuration list for PBXNativeTarget "CodexAccountSwitcher" */;
+			buildPhases = (
+				02B69801753DC26AEAC00350 /* Sources */,
+				6F60EFB20E10340C9733694C /* Frameworks */,
+				6A99BB95CCD2BD807552BFDD /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = CodexAccountSwitcher;
+			productName = CodexAccountSwitcher;
+			productReference = DDA44C7592A8B4A5C8DA032F /* CodexAccountSwitcher.app */;
+			productType = "com.apple.product-type.application";
+		};
+		CDA669AC074942EE82809348 /* CodexAccountSwitcherTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1239C5611C67CA7B260FBF4C /* Build configuration list for PBXNativeTarget "CodexAccountSwitcherTests" */;
+			buildPhases = (
+				241D3C491DD3F8E0EF842EC6 /* Sources */,
+				0C85D53252FBF122F9CD7F94 /* Frameworks */,
+				60AD4782FA6D555DC1A85904 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				8E1A26418CBDF2F4693C955A /* PBXTargetDependency */,
+			);
+			name = CodexAccountSwitcherTests;
+			productName = CodexAccountSwitcherTests;
+			productReference = AC7B1E456DE191C0A651D017 /* CodexAccountSwitcherTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		C86A1DEAF6C0A7B82B9EE6D6 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = 94A327D4E67BC7FEF92F6D1A /* Build configuration list for PBXProject "CodexAccountSwitcher" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 10827D1A70FECB75D6C32E31;
+			minimizedProjectReferenceProxies = 0;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 702256F6081A4762513077E9 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				BC3450C150900E02FDF98CA3 /* CodexAccountSwitcher */,
+				CDA669AC074942EE82809348 /* CodexAccountSwitcherTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		60AD4782FA6D555DC1A85904 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6A99BB95CCD2BD807552BFDD /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B89A4D511FB7FDBB6E99D0DF /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		02B69801753DC26AEAC00350 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				40596A1B83E9DF492155B562 /* AppEnvironment.swift in Sources */,
+				9DE1F908DDA9E1DAB8BBF9DF /* AppViewModel.swift in Sources */,
+				FA8C3F3FCF607DD8252E8BB0 /* CodexAccountSwitcherApp.swift in Sources */,
+				F6A7019956DE0B5C86A63D4B /* AccountType.swift in Sources */,
+				ABB6AEB38BD52D09BAB666D1 /* CapturedArtifact.swift in Sources */,
+				2490AA898F9AB21A4DFE5B83 /* CodexProfile.swift in Sources */,
+				04B34CDD558B6805EB41CC85 /* CredentialStorageMode.swift in Sources */,
+				8B55F5AB44A6F7D4A2C80632 /* KeychainReference.swift in Sources */,
+				2521B82C744B2640C5FEF836 /* QuotaSnapshot.swift in Sources */,
+				F6FAFD3660008B4F6789974D /* SwitchPhase.swift in Sources */,
+				4E00D10ABEE2E4AD92992DBC /* SwitchTransactionRecord.swift in Sources */,
+				AEA5EF3F1599FA94EAE754B3 /* CodexInstallationDetector.swift in Sources */,
+				2019D98F0FEDD6EB15E4DAAF /* CodexProcessController.swift in Sources */,
+				4F2C22B6FA850B1C30E9C352 /* ProfileManager.swift in Sources */,
+				0115B0B7A6F43036C33744CF /* QuotaProbeRunner.swift in Sources */,
+				27B8DBCBDDA30F296F68E417 /* QuotaService.swift in Sources */,
+				89A80F2309A604DD63F8F97E /* Redactor.swift in Sources */,
+				CB1158B87E1B1A15E526DBEA /* SecureLogger.swift in Sources */,
+				0D434E19521FFB4BB177C17E /* StartupLauncher.swift in Sources */,
+				0E1AC92B0461EAD551D194A9 /* SwitchService.swift in Sources */,
+				5AB98D68A16F7582791BFF36 /* SwitchStateMachine.swift in Sources */,
+				9911CB387DA77257C533348D /* CompositeCredentialStore.swift in Sources */,
+				4CA845C6F162D7F5E0E47BD8 /* CredentialStore.swift in Sources */,
+				A66BC37EFF3208056F078433 /* FileBackedCredentialStore.swift in Sources */,
+				213B1B40C7A9BEA9B5419312 /* KeychainCredentialStore.swift in Sources */,
+				1D16275B3BA72A1A54B3EE1F /* ProfileRepository.swift in Sources */,
+				7712F96A63D16B1E050DC5D1 /* AppError.swift in Sources */,
+				8AE5A9B60AFFF63EBDC91701 /* AtomicFileCoordinator.swift in Sources */,
+				052393D1224378FB52698EBA /* DateFormatting.swift in Sources */,
+				DCF234BE975E686A4437DDDB /* FileManager+Directories.swift in Sources */,
+				621FF61BA941995B75CCB07A /* FileSystemPaths.swift in Sources */,
+				1147D33EDE43C9A3C65FD86A /* DiagnosticsView.swift in Sources */,
+				66A03DA8B7580E8FDE1AB8DA /* MenuBarRootView.swift in Sources */,
+				66BC81F5DF301C615281D618 /* ProfileEditorView.swift in Sources */,
+				DA2FFA258A17FC8B8FC0270B /* ProfileRowView.swift in Sources */,
+				82B4ECFBF4C5CC324288D21B /* SettingsView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		241D3C491DD3F8E0EF842EC6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				80CCCD822EB8D50C339138D4 /* FileBackedCredentialStoreTests.swift in Sources */,
+				F2E7FA82AE29BE8571DA6F08 /* KeychainCredentialStoreTests.swift in Sources */,
+				88ECF81B7BBCEE298C534834 /* ProfileRepositoryTests.swift in Sources */,
+				040CC4DBB3A42CCA55DA5B4D /* QuotaProbeRunnerTests.swift in Sources */,
+				62A4DAB854D92171DDE3DC65 /* QuotaServiceTests.swift in Sources */,
+				42D03AB72DF7A8774B67A3AF /* RedactorTests.swift in Sources */,
+				C24938B3D6CE0704F4AFAF59 /* SwitchServiceTests.swift in Sources */,
+				FBC1298705F4293EA1574FB2 /* TestSupport.swift in Sources */,
+				2879F0F329A70F868A963842 /* TransactionStateMachineTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		8E1A26418CBDF2F4693C955A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = CodexAccountSwitcher;
+			target = BC3450C150900E02FDF98CA3 /* CodexAccountSwitcher */;
+			targetProxy = A030BF2EAB1876DFC1745A9E /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		141058967AA5A069699A07BA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		1514B7C15D53384A62E64382 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = local.codex.accountswitcher.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.10;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/CodexAccountSwitcher.app/Contents/MacOS/CodexAccountSwitcher";
+			};
+			name = Release;
+		};
+		5C77ED73BD9234B03514E8DB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Codex 账号切换器";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = local.codex.accountswitcher;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.10;
+			};
+			name = Release;
+		};
+		71299DD1C6925377089AA1CC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		80095DE491595FFFDFE4DB7C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Codex 账号切换器";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = local.codex.accountswitcher;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.10;
+			};
+			name = Debug;
+		};
+		CD644615730D7B3941B5BD8B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = local.codex.accountswitcher.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.10;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/CodexAccountSwitcher.app/Contents/MacOS/CodexAccountSwitcher";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1239C5611C67CA7B260FBF4C /* Build configuration list for PBXNativeTarget "CodexAccountSwitcherTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1514B7C15D53384A62E64382 /* Release */,
+				CD644615730D7B3941B5BD8B /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		94A327D4E67BC7FEF92F6D1A /* Build configuration list for PBXProject "CodexAccountSwitcher" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				141058967AA5A069699A07BA /* Debug */,
+				71299DD1C6925377089AA1CC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DA09AD694E7A1544F330D3FE /* Build configuration list for PBXNativeTarget "CodexAccountSwitcher" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5C77ED73BD9234B03514E8DB /* Release */,
+				80095DE491595FFFDFE4DB7C /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = C86A1DEAF6C0A7B82B9EE6D6 /* Project object */;
+}
